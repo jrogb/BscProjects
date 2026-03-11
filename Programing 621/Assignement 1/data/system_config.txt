@@ -1,0 +1,5 @@
+SystemName=Multi-Branch Banking Management System
+Version=1.0
+Bank=Standard Bank SA
+Currency=ZAR
+MaxLoginAttempts=3
